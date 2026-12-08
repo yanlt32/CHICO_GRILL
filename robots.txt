@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /v1-original/
+Disallow: /_dev/
 
 Sitemap: https://chicogrill.com.br/sitemap.xml

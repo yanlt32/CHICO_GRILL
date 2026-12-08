@@ -1,0 +1,186 @@
+/* Chico Grill V2: page CSS. Only what the kit lacks: the client's wordmark, the store list, the 3D stage,
+   the menu's photo column and the order cards. Tokens, grid, rows and buttons come from system.css. */
+
+/* ---------- the client's wordmark (Bebas Neue, the logo of the V1 site) ---------- */
+.cg-logo { font: 400 30px/1 "Bebas Neue", var(--font-display); letter-spacing: .02em; color: var(--ink); text-decoration: none; }
+.cg-logo span { color: var(--action); }
+.nav--split .nav__logo.cg-logo { font-size: 32px; }
+.cg-word { font-family: "Bebas Neue", var(--font-display); letter-spacing: .01em; line-height: 1; padding-top: .06em; }
+.cg-word span { color: var(--action); }
+
+/* ---------- shared: head row aside, menu labels, linked photographs ---------- */
+.head-aside { margin: 0; max-width: 44ch; color: var(--muted); font-size: var(--t-body); line-height: 1.5; }
+.head-aside .link { display: inline-block; }
+.menu-label { margin: 0 0 var(--s-3); color: var(--ink); }
+.photo-link { display: block; overflow: hidden; }
+.photo-link .pl-photo, .canal .pl-photo { overflow: hidden; }
+.photo-link img, .canal img:not(.ic) { transition: transform var(--m-image, 600ms) cubic-bezier(.2,.7,.2,1); }
+.rows .rows__name small { display: block; font-weight: 400; color: var(--muted); font-size: var(--t-body); line-height: 1.45; }
+.rows--tight > li { padding-block: 10px; }
+.rows--tight > li:first-child { padding-top: 0; }
+
+/* ---------- unidades ---------- */
+.lojas-search__label { display: block; font: 500 var(--t-small)/1.4 var(--font-text); color: var(--ink); }
+.lojas-search {
+  width: 100%; height: 48px; padding: 0 var(--s-4); font: 400 16px/1 var(--font-text); color: var(--ink);
+  background: var(--bg); border: 1px solid var(--line-strong); border-radius: var(--r-sm);
+}
+.lojas-search::placeholder { color: var(--muted); }
+.lojas-search:focus-visible { outline: 2px solid var(--action); outline-offset: 2px; }
+.regioes { margin-top: var(--s-6); }
+.regioes li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; min-height: 44px; }
+.regioes li > a { justify-self: start; }
+.regioes li > span { color: var(--muted); font-variant-numeric: tabular-nums; }
+
+.lojas { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 var(--s-5); align-items: stretch; }
+.lojas .t-label { margin: 0 0 var(--s-2); color: var(--ink); }
+.lojas__label2 { margin-top: var(--s-6) !important; }
+.lojas__list { list-style: none; margin: 0; padding: 0; }
+.lojas__list li {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: var(--s-3);
+  padding: 8px 0; border-bottom: 1px solid var(--line); transition: opacity .2s ease;
+}
+.lojas__name { font-weight: 500; font-size: 16px; line-height: 22px; }
+.lojas__hours { font-size: 14px; line-height: 22px; color: var(--muted); text-align: right; font-variant-numeric: tabular-nums; }
+.lojas__street { grid-column: 1 / -1; font-size: 16px; line-height: 22px; color: var(--muted); }
+.lojas.is-filtering li { opacity: .28; }
+.lojas.is-filtering li.is-hit { opacity: 1; }
+.lojas.is-filtering li.is-hit .lojas__name { color: var(--action); }
+
+/* ---------- anatomia: two screens, the stage pinned for one screen of scroll ---------- */
+#anatomia { --h: 2; }
+#anatomia > .wrap.anat__pin { position: sticky; top: var(--padt); height: calc(100svh - var(--padt) - var(--padb) - var(--bar)); }
+.anat__grid { height: 100%; align-items: stretch; }
+.anat__copy { display: flex; flex-direction: column; min-height: 0; }
+.anat__copy .section-head { margin-bottom: var(--s-6); }
+.anat__list { list-style: none; margin: 0; padding: 0; counter-reset: none; }
+.anat__list li { border-bottom: 1px solid var(--line); }
+.anat__list button {
+  display: grid; grid-template-columns: 40px minmax(0, 1fr); align-items: baseline; width: 100%; min-height: 44px;
+  padding: 10px 0; text-align: left; font: inherit; color: var(--muted); background: none; border: 0; cursor: pointer;
+}
+.anat__n { font: 500 13px/1 var(--font-text); font-variant-numeric: tabular-nums; color: var(--muted); }
+.anat__name { font: var(--display-weight) 20px/1.3 var(--font-display); letter-spacing: var(--display-tracking); color: var(--muted); }
+.anat__text {
+  grid-column: 2; display: block; max-height: 0; overflow: hidden; opacity: 0; color: var(--ink);
+  font-size: 16px; line-height: 1.5;
+}
+.anat__list button:hover .anat__name { color: var(--ink); }
+.anat__list button[aria-pressed="true"] .anat__n { color: var(--action); }
+.anat__list button[aria-pressed="true"] .anat__name { color: var(--ink); }
+.anat__list button[aria-pressed="true"] .anat__text { max-height: 6em; opacity: 1; margin-top: var(--s-2); }
+.anat__stage { position: relative; min-height: 0; height: 100%; overflow: hidden; }
+.anat__fallback { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.anat__canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: pan-y; cursor: grab; opacity: 0; transition: opacity .6s ease; }
+.anat__canvas:active { cursor: grabbing; }
+.anat__stage.is-gl .anat__canvas { opacity: 1; }
+.anat__stage.is-gl .anat__fallback { display: none; }
+
+/* ---------- burgers: the lists and two photographs left, the tall photograph right ---------- */
+.menu-grid { align-items: stretch; }
+.menu-col { display: flex; flex-direction: column; }
+.menu-strip { margin-top: var(--s-5); }
+.menu-strip .pl-photo > img { width: 100%; height: auto; }
+.menu-tall { align-self: stretch; }
+.menu-tall .pl-photo { height: 100%; }
+.menu-tall .pl-photo > img { width: 100%; height: 100%; max-height: none; aspect-ratio: auto; object-fit: cover; object-position: 50% 60%; }
+
+/* ---------- espetos: six details under the groups ---------- */
+.strip6 { margin-top: var(--s-6); }
+.strip6 .pl-photo > img { width: 100%; height: auto; }
+
+/* ---------- história ---------- */
+.historia__photos { margin-top: var(--s-7); }
+.historia__photos .pl-photo > img { width: 100%; height: auto; }
+
+/* ---------- hero: a taller photograph, so the first screen ends on the button ---------- */
+@media (min-width: 1024px) { .hero--place { --photo: min(540px, 58svh); } }
+
+/* ---------- unidades: the card as tall as the square photograph ---------- */
+#unidades .group > .grid { align-items: stretch; }
+#unidades .visit--card { display: flex; flex-direction: column; justify-content: space-between; }
+
+/* ---------- pedidos ---------- */
+.qa { margin-top: var(--s-6); }
+.qa .qa__item h3 { margin: 0 0 var(--s-2); font: var(--display-weight) 20px/1.3 var(--font-display); letter-spacing: var(--display-tracking); }
+.qa .qa__item p { margin: 0; color: var(--ink); font-size: 16px; line-height: 1.5; }
+.canais, .qa { align-items: stretch; }
+.canal { display: flex; flex-direction: column; gap: var(--s-3); color: var(--ink); text-decoration: none; transition: transform .25s cubic-bezier(.2,.7,.2,1); }
+.canal:hover { transform: translateY(-2px); }
+.canal .pl-photo > img { width: 100%; height: auto; }
+.canal__head { display: flex; align-items: center; gap: var(--s-3); margin-top: var(--s-2); font: var(--display-weight) 20px/1.3 var(--font-display); letter-spacing: var(--display-tracking); }
+.canal__head .ic { flex: none; }
+.canal:hover .canal__head { color: var(--action); }
+.canal__text { color: var(--ink); font-size: 16px; line-height: 1.5; }
+
+/* ---------- tablet ---------- */
+@media (max-width: 1023px) {
+  .lojas { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--s-6); }
+  .menu-tall { display: none; }
+  .menu-col { grid-column: 1 / -1; }
+  .canais > .canal { grid-column: auto / span 6; }
+  .canais .pl-photo > img { aspect-ratio: 16 / 9; object-fit: cover; }
+  .anat__grid { display: flex; flex-direction: column; gap: var(--s-5); }
+  .anat__copy { flex: none; }
+  .anat__copy .section-head { margin-bottom: var(--s-4); }
+  .anat__list li:not(:has(button[aria-pressed="true"])) { display: none; }
+  .anat__list:not(:has(button[aria-pressed="true"])) li:first-child { display: block; }
+  .anat__list li { border-bottom: 0; }
+  .anat__stage { flex: 1 1 auto; height: auto; }
+}
+
+/* ---------- phone ---------- */
+@media (max-width: 639px) {
+  .cg-logo, .nav--split .nav__logo.cg-logo { font-size: 26px; }
+  .lojas { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 12px; }
+  .lojas__list li { grid-template-columns: 1fr; padding: 6px 0; }
+  .lojas__hours { text-align: left; }
+  .lojas__street { display: none; }
+  .head-aside .link { margin-left: 0; display: inline-block; }
+  .strip6 > a { grid-column: auto / span 6; }
+  .strip6 > a:nth-child(n+5) { display: none; }
+  .canais .pl-photo { display: none; }
+  .historia__photos > figure { grid-column: 1 / -1; }
+  .historia__photos > figure:nth-child(n+2) { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .anat__text, .anat__canvas, .lojas__list li { transition: none; }
+}
+
+/* ---------- the V1 look: Bebas Neue titles, the orange word, pill buttons ---------- */
+:root[data-type="place"][data-radius] { --r-btn: 9999px; --r-lg: 16px; --r-md: 12px; --r-sm: 8px; }
+.pl-photo, .photo-link, .anat__stage, #unidades .visit--card { border-radius: var(--r-lg); overflow: hidden; }
+.pl-photo > img { border-radius: inherit; }
+:root main h2, :root .closing__cta h2 { font-size: clamp(40px, 2.2vw + 20px, 56px); line-height: .98; letter-spacing: .01em; }
+h1, h2, .anat__name, .canal__head, .qa .qa__item h3 { text-transform: uppercase; }
+h1 em, h2 em {
+  font-style: normal; color: var(--action);
+  background: linear-gradient(135deg, #f97316, #fbbf24); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+}
+main .hero.hero--place .hero__text > h1#hero-h { font-size: clamp(48px, 2.6vw + 34px, 72px); line-height: .96; letter-spacing: .01em; }
+.anat__name, .canal__head, .qa .qa__item h3 { font-size: 24px; letter-spacing: .02em; }
+
+.btn { font-weight: 600; }
+
+/* ---------- head rows: the h2 on the left line, the aside from the split line ---------- */
+.head-row { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; align-items: start; max-width: none; }
+.head-row > .head-aside { padding-top: 6px; margin: 0 !important; align-self: start; }
+.head-row > div > h2 { margin: 0; }
+.head-row > div { grid-column: 1 / 7; }
+.head-row > .head-aside { grid-column: 7 / -1; max-width: none; }
+@media (max-width: 1023px) { .head-row { display: block; } .head-row > .head-aside { margin-top: var(--s-3); } }
+
+/* ---------- phone: the store list shows the names; a search hit opens its street and hours ---------- */
+@media (max-width: 639px) {
+  .lojas__hours { display: none; }
+  .lojas.is-filtering li.is-hit .lojas__hours, .lojas.is-filtering li.is-hit .lojas__street { display: block; }
+  .lojas__list li { padding: 5px 0; }
+  #unidades .regioes { display: none; }
+  #unidades .group .pl-photo > img { aspect-ratio: 4 / 3; max-height: none; }
+  .rows--tight > li { padding-block: 8px; }
+  .strip6 > a:nth-child(n+3) { display: none; }
+  .canais .pl-photo { display: block; }
+  .canais .pl-photo > img { aspect-ratio: 16 / 9; object-fit: cover; }
+  .canais > .canal { grid-column: 1 / -1; }
+}

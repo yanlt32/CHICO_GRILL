@@ -1,0 +1,186 @@
+{
+ "url": "http://127.0.0.1:5300/index.html",
+ "views": {
+  "desktop": {
+   "width": 1440,
+   "height": 900,
+   "navH": 65,
+   "scrollHeight": 8142,
+   "screens": 9.05,
+   "sections": [
+    {
+     "n": 1,
+     "tag": "section",
+     "id": "hero",
+     "cls": "hero",
+     "top": 0,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-01-a.jpg",
+       "scrollY": 0
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "tag": "section",
+     "id": "unidades",
+     "cls": "unidades unidades-v2",
+     "top": 969,
+     "h": 673,
+     "hScreens": 0.75,
+     "offGrid": 673,
+     "tiles": [
+      {
+       "file": "desktop-sec-02-a.jpg",
+       "scrollY": 969
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "tag": "section",
+     "id": "sobre",
+     "cls": "sobre",
+     "top": 1642,
+     "h": 957,
+     "hScreens": 1.06,
+     "offGrid": 57,
+     "tiles": [
+      {
+       "file": "desktop-sec-03-a.jpg",
+       "scrollY": 1642
+      },
+      {
+       "file": "desktop-sec-03-b.jpg",
+       "scrollY": 1699
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "tag": "section",
+     "id": "anatomia",
+     "cls": "anatomia",
+     "top": 2599,
+     "h": 1800,
+     "hScreens": 2,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-04-a.jpg",
+       "scrollY": 2599
+      },
+      {
+       "file": "desktop-sec-04-b.jpg",
+       "scrollY": 3499
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "tag": "section",
+     "id": "cardapio",
+     "cls": "cardapio",
+     "top": 4399,
+     "h": 790,
+     "hScreens": 0.88,
+     "offGrid": 790,
+     "tiles": [
+      {
+       "file": "desktop-sec-05-a.jpg",
+       "scrollY": 4399
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "tag": "section",
+     "id": "delivery",
+     "cls": "delivery",
+     "top": 5188,
+     "h": 870,
+     "hScreens": 0.97,
+     "offGrid": 870,
+     "tiles": [
+      {
+       "file": "desktop-sec-06-a.jpg",
+       "scrollY": 5188
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "tag": "section",
+     "id": "",
+     "cls": "instagram",
+     "top": 6059,
+     "h": 602,
+     "hScreens": 0.67,
+     "offGrid": 602,
+     "tiles": [
+      {
+       "file": "desktop-sec-07-a.jpg",
+       "scrollY": 6059
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "tag": "section",
+     "id": "faq",
+     "cls": "faq-section",
+     "top": 6661,
+     "h": 538,
+     "hScreens": 0.6,
+     "offGrid": 538,
+     "tiles": [
+      {
+       "file": "desktop-sec-08-a.jpg",
+       "scrollY": 6661
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "tag": "section",
+     "id": "",
+     "cls": "cta-final",
+     "top": 7199,
+     "h": 571,
+     "hScreens": 0.63,
+     "offGrid": 571,
+     "tiles": [
+      {
+       "file": "desktop-sec-09-a.jpg",
+       "scrollY": 7199
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "tag": "footer",
+     "id": "",
+     "cls": "footer",
+     "top": 7769,
+     "h": 372,
+     "hScreens": 0.41,
+     "offGrid": 372,
+     "tiles": [
+      {
+       "file": "desktop-sec-10-a.jpg",
+       "scrollY": 7242,
+       "cutTop": 527,
+       "height": 372
+      }
+     ]
+    }
+   ],
+   "consoleErrors": []
+  }
+ },
+ "at": "2026-12-07T23:08:01.221Z"
+}

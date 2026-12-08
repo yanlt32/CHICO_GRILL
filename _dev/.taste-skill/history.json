@@ -1,0 +1,21 @@
+{
+ "palettes": [],
+ "types": [],
+ "dealt": [
+  "besley",
+  "rethink",
+  "nunito"
+ ],
+ "moments": [
+  {
+   "id": "photo-chapters",
+   "at": "2026-12-07T21:51:27.742Z",
+   "seed": "ef60c0ef"
+  },
+  {
+   "id": "word-highlight",
+   "at": "2026-12-07T21:51:27.742Z",
+   "seed": "ef60c0ef"
+  }
+ ]
+}

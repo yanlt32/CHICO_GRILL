@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="pt-BR" data-type="place" data-radius="soft" data-buttons="pill" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chico Grill: hambúrguer de costela e espeto na brasa em São Paulo</title>
+<meta name="description" content="Burgers de costela com cheddar e espetos na brasa desde 2000, em mais de 40 lojas na capital e na Grande SP, com delivery pelo iFood, WhatsApp e Keeta.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Chico Grill: hambúrguer e espeto na brasa em SP">
+<meta property="og:description" content="Burgers de costela, cheddar e espetos na brasa em mais de 40 lojas em São Paulo.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.png" type="image/png">
+<meta name="theme-color" content="#080808">
+<!-- <link rel="canonical" href="https://chicogrill.com.br/"> : a V2 entra no domínio quando substituir a V1 -->
+<meta name="site-kind" content="other">
+<meta name="page-type" content="place">
+<meta name="page-kind" content="place">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FoodEstablishment",
+  "name": "Chico Grill",
+  "description": "Hambúrgueres de costela com cheddar e espetos na brasa. Mais de 40 unidades em São Paulo.",
+  "servesCuisine": ["Hamburgueria", "Churrasco"],
+  "priceRange": "R$4 - R$47",
+  "paymentAccepted": "Cash, Credit Card, PIX",
+  "address": { "@type": "PostalAddress", "addressLocality": "São Paulo", "addressRegion": "SP", "addressCountry": "BR" },
+  "sameAs": ["https://instagram.com/chicogrill_01", "https://linktr.ee/Chicogrill__01"],
+  "foundingDate": "2000"
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:opsz,wght@9..40,400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #080808; --p-surface: #111111; --p-ink: #ffffff; --p-muted: #a3a3a3;
+  --p-accent: #f97316; --p-accent-ink: #080808; --p-action: #f97316; --p-action-ink: #080808;
+  --p-inv-bg: #ffffff; --p-inv-surface: #f2f2f2; --p-inv-ink: #080808; --p-inv-muted: #555555;
+  --p-inv-accent: #080808; --p-inv-accent-ink: #ffffff; --p-inv-action: #080808; --p-inv-action-ink: #ffffff;
+  --font-display: "Bebas Neue", Impact, sans-serif;
+  --font-text: "DM Sans", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: 0.01em;
+}
+</style>
+<link rel="stylesheet" href="page.css">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/word-highlight/moment.js">
+</head>
+<body>
+<!-- type: place (restaurante em rede: 40+ lojas, delivery)
+     deal: hero place (fixo), nav nav-split, close close-word (momento de tipo "name"), footer footer-columns,
+           rhythm surface-pairs (cardápio: burgers + espetos numa faixa --g-alt), buttons arrow,
+           mark: o logotipo do cliente (wordmark CHICO GRILL em Bebas Neue) no lugar do mark sorteado (leaf),
+           paleta e tipo: os do site V1 do cliente (#080808, #111111, #ffffff, #f97316; Bebas Neue e DM Sans), via start.mjs brand
+           oferta tall-small (burgers), place story -> seção história; quartos: não usado
+     moments: word-highlight (#historia). Pedido do cliente: seção 3D do hambúrguer (#anatomia), Three.js, um contexto WebGL. -->
+<header class="nav nav--split">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Pular para o conteúdo</a>
+    <nav class="nav__links" aria-label="Principal">
+      <div class="nav__item"><a class="nav__link" href="#unidades">Unidades</a></div>
+      <div class="nav__item"><a class="nav__link" href="#anatomia">Anatomia</a></div>
+      <div class="nav__item"><a class="nav__link" href="#burgers">Burgers</a></div>
+      <div class="nav__item"><a class="nav__link" href="#espetos">Espetos</a></div>
+    </nav>
+    <a class="nav__logo cg-logo" href="#top" aria-label="Chico Grill, início">CHICO<span>GRILL</span></a>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="#pedir">Pedir delivery</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO (place): a foto sem nada por cima; as palavras abaixo, no fundo da página.
+       Encaixe do cliente: troque por uma foto do álbum Lightroom "Guarulhos" (fachada ou chapa), images/guarulhos/hero.jpg -->
+  <section class="hero hero--place" data-enter aria-labelledby="hero-h">
+    <img class="hero__bg" data-phone-fill src="images/e.jpg" alt="Hambúrguer de costela com cheddar na grelha, parede de tijolos ao fundo" style="--ly-pos: 50% 58%" fetchpriority="high" data-source="client" data-subject="burger na grelha">
+    <div class="wrap"><div class="hero-text">
+      <div class="hero__text">
+        <h1 id="hero-h">Hambúrguer e espeto na <em>brasa</em> em SP</h1>
+        <p class="hero__lead">Costela, cheddar e vinagrete desde 2000, em mais de 40 lojas abertas à noite.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="#pedir">Pedir delivery<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
+      </div>
+    </div></div>
+  </section>
+
+  <!-- UNIDADES (visit, tela 2): duas telas. Tela 1: o h2, o painel de busca e a foto. Tela 2: a lista por região. -->
+  <section class="section g2 g2m" id="unidades" data-place="visit" aria-labelledby="unidades-h">
+    <div class="wrap">
+      <div class="group">
+        <div class="section-head">
+          <h2 id="unidades-h">Mais de 40 lojas em São Paulo e na Grande SP</h2>
+        </div>
+        <div class="grid grid--top">
+          <div class="visit visit--card span-6">
+            <div class="stack-4">
+              <label class="lojas-search__label" for="busca-loja">Procure pelo bairro ou pela cidade</label>
+              <input class="lojas-search" id="busca-loja" type="search" autocomplete="off" placeholder="Moema, Guarulhos, Diadema" aria-describedby="busca-status">
+              <p class="t-small muted" id="busca-status" role="status" data-lojas-status>36 lojas na lista. Os horários mudam de uma loja para outra.</p>
+            </div>
+            <ul class="visit__rows regioes">
+              <li><a class="link" href="#regiao-sul">Zona Sul</a><span>18 lojas</span></li>
+              <li><a class="link" href="#regiao-oeste">Zona Oeste</a><span>3 lojas</span></li>
+              <li><a class="link" href="#regiao-norte">Zona Norte e Leste</a><span>5 lojas</span></li>
+              <li><a class="link" href="#regiao-gsp">Grande SP e interior</a><span>10 lojas</span></li>
+            </ul>
+          </div>
+          <!-- Encaixe do cliente: fachada da loja Guarulhos (álbum Lightroom de @Ry.Fotos), images/guarulhos/fachada.jpg -->
+          <figure class="pl-photo span-6 start-7" style="--pl-r: 1"><img src="images/y.jpg" alt="Mão de luva preta segurando um hambúrguer de costela embrulhado no papel" loading="lazy" data-source="client" data-subject="burger na mão"></figure>
+        </div>
+      </div>
+
+      <div class="lojas" data-lojas>
+        <div class="lojas__col" id="regiao-sul">
+          <p class="t-label">Zona Sul</p>
+          <ul class="lojas__list">
+            <li><span class="lojas__name">Moema</span><span class="lojas__hours">20h às 2h</span><span class="lojas__street">Alameda dos Pamaris</span></li>
+            <li><span class="lojas__name">Vila Olímpia</span><span class="lojas__hours">Seg a sáb, 18h às 2h</span><span class="lojas__street">Rua Gomes de Carvalho</span></li>
+            <li><span class="lojas__name">Faria Lima</span><span class="lojas__hours">Diário, 10h às 3h</span><span class="lojas__street">Av. Brigadeiro Faria Lima</span></li>
+            <li><span class="lojas__name">Atlântica</span><span class="lojas__hours">20h às 2h</span><span class="lojas__street">Av. Atlântica</span></li>
+            <li><span class="lojas__name">Parque das Árvores</span><span class="lojas__hours">18h às 2h</span><span class="lojas__street">Av. do Arvoreiro</span></li>
+            <li><span class="lojas__name">Miguel Estefano</span><span class="lojas__hours">20h às 2h</span><span class="lojas__street">Av. Miguel Estefano</span></li>
+            <li><span class="lojas__name">Jabaquara</span><span class="lojas__hours">Ter a sáb, 18h às 0h</span><span class="lojas__street">Av. Eng. Armando de Arruda Pereira</span></li>
+            <li><span class="lojas__name">Jardim Mirna</span><span class="lojas__hours">20h30 às 2h</span><span class="lojas__street">Av. Antônio Carlos Benjamin dos Santos</span></li>
+            <li><span class="lojas__name">Cupecê</span><span class="lojas__hours">Seg a sáb, 20h às 2h</span><span class="lojas__street">Av. Santa Fonso</span></li>
+          </ul>
+        </div>
+        <div class="lojas__col" aria-label="Zona Sul, continuação">
+          <p class="t-label" aria-hidden="true">Zona Sul</p>
+          <ul class="lojas__list">
+            <li><span class="lojas__name">Capão</span><span class="lojas__hours">Ter a dom</span><span class="lojas__street">Av. Comendador Sant'Anna</span></li>
+            <li><span class="lojas__name">Abrão de Moraes</span><span class="lojas__hours">Seg a sáb, 20h às 2h</span><span class="lojas__street">Rua Dom Antônio Galvão</span></li>
+            <li><span class="lojas__name">Heliópolis</span><span class="lojas__hours">Seg a sáb, 20h às 2h</span><span class="lojas__street">Estrada das Lágrimas</span></li>
+            <li><span class="lojas__name">Pinheiros</span><span class="lojas__hours">Seg a sáb, 20h30 às 2h</span><span class="lojas__street">Rua Butantã</span></li>
+            <li><span class="lojas__name">Jardim Primavera</span><span class="lojas__hours">18h30 às 2h</span><span class="lojas__street">Praça João Beiçola</span></li>
+            <li><span class="lojas__name">Jardim Eliana</span><span class="lojas__hours">20h às 2h</span><span class="lojas__street">Av. Dona Belmira Marin</span></li>
+            <li><span class="lojas__name">Sabará</span><span class="lojas__hours">19h às 1h</span><span class="lojas__street">Av. Nossa Senhora do Sabará</span></li>
+            <li><span class="lojas__name">SP Market</span><span class="lojas__hours">18h às 2h</span><span class="lojas__street">Av. Octalles Marcondes Ferreira</span></li>
+            <li><span class="lojas__name">Santa Lúcia</span><span class="lojas__hours">Diário, 18h às 0h</span><span class="lojas__street">Rua Miguel de Jesus Correia</span></li>
+          </ul>
+        </div>
+        <div class="lojas__col">
+          <p class="t-label" id="regiao-oeste">Zona Oeste</p>
+          <ul class="lojas__list">
+            <li><span class="lojas__name">Jaguaré</span><span class="lojas__hours">20h às 2h</span><span class="lojas__street">Praça Professor Luis Gonzaga</span></li>
+            <li><span class="lojas__name">Raposo</span><span class="lojas__hours">Diário, 20h às 2h</span><span class="lojas__street">Rua Bernardo dos Santos</span></li>
+            <li><span class="lojas__name">Taboão da Serra</span><span class="lojas__hours">18h30 às 2h</span><span class="lojas__street">Estrada Kizaemon Takeuti</span></li>
+          </ul>
+          <p class="t-label lojas__label2" id="regiao-norte">Zona Norte e Leste</p>
+          <ul class="lojas__list">
+            <li><span class="lojas__name">Vila Formosa</span><span class="lojas__hours">16h30 às 2h</span><span class="lojas__street">Praça Sampaio Vidal</span></li>
+            <li><span class="lojas__name">Arthur Alvim</span><span class="lojas__hours">Diário, 19h30 às 2h</span><span class="lojas__street">Praça do Morcegão</span></li>
+            <li><span class="lojas__name">Vila Matilde</span><span class="lojas__hours">Diário, a partir das 19h</span><span class="lojas__street">Praça da Toco</span></li>
+            <li><span class="lojas__name">Freguesia</span><span class="lojas__hours">Diário, 20h30 às 2h</span><span class="lojas__street">Av. Ministro Petrônio Portela</span></li>
+            <li><span class="lojas__name">Casa Verde</span><span class="lojas__hours">20h às 2h</span><span class="lojas__street">Av. Engenheiro Caetano Álvares</span></li>
+          </ul>
+        </div>
+        <div class="lojas__col" id="regiao-gsp">
+          <p class="t-label">Grande SP e interior</p>
+          <ul class="lojas__list">
+            <li><span class="lojas__name">Guarulhos</span><span class="lojas__hours">Ter a dom, 17h às 1h</span><span class="lojas__street">Av. Francisco Conde</span></li>
+            <li><span class="lojas__name">Diadema Campanário</span><span class="lojas__hours">Qua a seg, 20h às 0h</span><span class="lojas__street">Av. Brasília</span></li>
+            <li><span class="lojas__name">Inamar Diadema</span><span class="lojas__hours">Seg a sáb, 20h às 2h</span><span class="lojas__street">Av. Antônio Silva Cunha Bueno</span></li>
+            <li><span class="lojas__name">São Bernardo</span><span class="lojas__hours">Fecha aos domingos</span><span class="lojas__street">Av. Marechal Deodoro</span></li>
+            <li><span class="lojas__name">Santo Eduardo</span><span class="lojas__hours">18h30 às 2h</span><span class="lojas__street">Rua Padre Nelson José Nigris</span></li>
+            <li><span class="lojas__name">Itape</span><span class="lojas__hours">19h às 0h</span><span class="lojas__street">Rua Victor Manzini</span></li>
+            <li><span class="lojas__name">Mega Loja</span><span class="lojas__hours">19h às 2h</span><span class="lojas__street">Av. Atlântica</span></li>
+            <li><span class="lojas__name">Embu das Artes</span><span class="lojas__hours">Horário na loja</span><span class="lojas__street">Av. Elias Yazbek</span></li>
+            <li><span class="lojas__name">Ourives</span><span class="lojas__hours">Seg a sáb, 7h às 1h</span><span class="lojas__street">Rua Luiz Feriani</span></li>
+            <li><span class="lojas__name">Ribeirão Preto</span><span class="lojas__hours">19h às 2h</span><span class="lojas__street">Av. Independência</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANATOMIA (pedido do cliente): o Big Jojo em 3D. A seção fica presa na tela enquanto a rolagem abre o
+       lanche camada por camada; clique numa camada da lista ou no próprio lanche. Sem WebGL: a foto do Big Jojo. -->
+  <section class="section anat" id="anatomia" aria-labelledby="anat-h" data-anat>
+    <div class="wrap anat__pin">
+      <div class="grid grid--top anat__grid">
+        <div class="anat__copy span-5">
+          <div class="section-head">
+            <h2 id="anat-h">Anatomia do Big Jojo, o duplo mais pedido</h2>
+            <p>Role a página para abrir o lanche. Arraste o burger para girar e toque numa camada para ler sobre ela.</p>
+          </div>
+          <ol class="anat__list" data-anat-list>
+            <li><button type="button" data-layer="0" aria-pressed="false"><span class="anat__n">01</span><span class="anat__name">Pão artesanal</span><span class="anat__text">O mesmo pão macio em toda a linha Big, montado na hora do pedido.</span></button></li>
+            <li><button type="button" data-layer="1" aria-pressed="false"><span class="anat__n">02</span><span class="anat__name">Molho especial</span><span class="anat__text">A receita da casa. Vai em todos os burgers e lanches do cardápio.</span></button></li>
+            <li><button type="button" data-layer="2" aria-pressed="false"><span class="anat__n">03</span><span class="anat__name">Vinagrete</span><span class="anat__text">Tomate, cebola e pimentão picados: o vinagrete do churrasco, levado para dentro do pão.</span></button></li>
+            <li><button type="button" data-layer="3" aria-pressed="false"><span class="anat__n">04</span><span class="anat__name">Cheddar cremoso</span><span class="anat__text">O cheddar que escorre pela borda, sobre a primeira carne.</span></button></li>
+            <li><button type="button" data-layer="4" aria-pressed="false"><span class="anat__n">05</span><span class="anat__name">Burger de costela</span><span class="anat__text">Carne de costela selecionada todo dia, feita na chapa no momento do pedido.</span></button></li>
+            <li><button type="button" data-layer="5" aria-pressed="false"><span class="anat__n">06</span><span class="anat__name">Mais cheddar</span><span class="anat__text">A segunda camada de cheddar, entre as duas carnes.</span></button></li>
+            <li><button type="button" data-layer="6" aria-pressed="false"><span class="anat__n">07</span><span class="anat__name">Segunda costela</span><span class="anat__text">É ela que faz do Jojo um duplo. O Toguro leva três carnes e o Bony, quatro.</span></button></li>
+            <li><button type="button" data-layer="7" aria-pressed="false"><span class="anat__n">08</span><span class="anat__name">Barbecue</span><span class="anat__text">Barbecue escuro na base, o toque defumado que lembra a brasa.</span></button></li>
+          </ol>
+        </div>
+        <div class="anat__stage span-7" data-anat-stage>
+          <img class="anat__fallback" src="images/jojo.jpg" alt="Big Jojo: hambúrguer duplo de costela com cheddar, ao lado de vinagrete e refrigerante" loading="lazy" data-source="client" data-subject="Big Jojo">
+          <canvas class="anat__canvas" role="img" aria-label="Big Jojo em 3D, com as camadas separadas: pão, molho especial, vinagrete, cheddar, duas carnes de costela e barbecue"></canvas>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BURGERS (oferta 1, faixa --g-alt): tall-small. As listas à esquerda, a foto alta à direita. -->
+  <section class="section ground-surface" id="burgers" aria-labelledby="burgers-h">
+    <div class="wrap">
+      <div class="section-head head-row">
+        <div><h2 id="burgers-h">Burgers e lanches <em>no pão</em></h2></div>
+        <p class="head-aside">Vinagrete, barbecue e molho especial em todos. <a class="link" href="#pedir">Ver canais de pedido</a></p>
+      </div>
+      <div class="grid grid--top menu-grid">
+        <div class="menu-col span-6">
+          <div class="grid grid--top">
+            <div class="span-6">
+              <p class="t-label menu-label">Burgers de costela</p>
+              <ul class="rows">
+                <li><span class="rows__name">Big Najila<small>Uma carne e cheddar</small></span><span class="rows__value">R$ 18,00</span></li>
+                <li><span class="rows__name">Big Jojo<small>Duas carnes, o mais pedido</small></span><span class="rows__value">R$ 29,00</span></li>
+                <li><span class="rows__name">Big Toguro<small>Três carnes</small></span><span class="rows__value">R$ 39,00</span></li>
+                <li><span class="rows__name">Big Bony<small>Quatro carnes</small></span><span class="rows__value">R$ 47,00</span></li>
+              </ul>
+            </div>
+            <div class="span-6">
+              <p class="t-label menu-label">Picanha e espeto</p>
+              <ul class="rows">
+                <li><span class="rows__name">Big Picanha<small>Bife de picanha e cheddar</small></span><span class="rows__value">R$ 24,00</span></li>
+                <li><span class="rows__name">X-Picanha<small>Com pasta de alho</small></span><span class="rows__value">R$ 24,00</span></li>
+                <li><span class="rows__name">Medalhão<small>Com pasta de alho</small></span><span class="rows__value">R$ 17,00</span></li>
+                <li><span class="rows__name">Lanche de espeto<small>Duplo por R$ 24,00</small></span><span class="rows__value">R$ 15,00</span></li>
+              </ul>
+            </div>
+          </div>
+          <div class="grid menu-strip">
+            <a class="photo-link m-zoom span-6" href="#pedir" aria-label="Pedir o Big Picanha"><figure class="pl-photo" style="--pl-r: 1.6"><img src="images/pic.jpg" alt="Big Picanha com cheddar e vinagrete sobre a tábua" loading="lazy" data-source="client" data-subject="Big Picanha"></figure></a>
+            <a class="photo-link m-zoom span-6" href="#pedir" aria-label="Pedir o lanche de espeto"><figure class="pl-photo" style="--pl-r: 1.6"><img src="images/duplo.jpg" alt="Lanche de espeto no pão com maionese e vinagrete" loading="lazy" data-source="client" data-subject="lanche de espeto"></figure></a>
+          </div>
+        </div>
+        <a class="photo-link m-zoom span-6 start-7 menu-tall" href="#pedir" aria-label="Pedir o Big Toguro"><figure class="pl-photo"><img src="images/toguro.jpg" alt="Big Toguro, três carnes de costela com cheddar escorrendo e barbecue" loading="lazy" data-source="client" data-subject="Big Toguro"></figure></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESPETOS (oferta 2, a mesma faixa --g-alt): strip. Três grupos e seis detalhes. -->
+  <section class="section ground-surface" id="espetos" style="--hm: 2" aria-labelledby="espetos-h">
+    <div class="wrap">
+      <div class="section-head head-row">
+        <div><h2 id="espetos-h">Espetos <em>na brasa</em> e bebidas</h2></div>
+        <p class="head-aside">Especiais a R$ 14,00, tradicionais a R$ 11,00.</p>
+      </div>
+      <div class="grid grid--top">
+        <div class="span-4">
+          <p class="t-label menu-label">Boi e porco</p>
+          <ul class="rows rows--tight">
+            <li><span class="rows__name">Medalhão de carne</span><span class="rows__value">R$ 14,00</span></li>
+            <li><span class="rows__name">Kafta com queijo</span><span class="rows__value">R$ 14,00</span></li>
+            <li><span class="rows__name">Carne</span><span class="rows__value">R$ 11,00</span></li>
+            <li><span class="rows__name">Kafta</span><span class="rows__value">R$ 11,00</span></li>
+            <li><span class="rows__name">Panceta</span><span class="rows__value">R$ 11,00</span></li>
+            <li><span class="rows__name">Linguiça toscana</span><span class="rows__value">R$ 11,00</span></li>
+            <li><span class="rows__name">Linguiça apimentada</span><span class="rows__value">R$ 11,00</span></li>
+          </ul>
+        </div>
+        <div class="span-4">
+          <p class="t-label menu-label">Frango, queijo e pão</p>
+          <ul class="rows rows--tight">
+            <li><span class="rows__name">Medalhão de frango</span><span class="rows__value">R$ 14,00</span></li>
+            <li><span class="rows__name">Misto</span><span class="rows__value">R$ 11,00</span></li>
+            <li><span class="rows__name">Filé de frango</span><span class="rows__value">R$ 11,00</span></li>
+            <li><span class="rows__name">Coração</span><span class="rows__value">R$ 11,00</span></li>
+            <li><span class="rows__name">Tulipa</span><span class="rows__value">R$ 11,00</span></li>
+            <li><span class="rows__name">Queijo coalho</span><span class="rows__value">R$ 11,00</span></li>
+            <li><span class="rows__name">Pão de alho</span><span class="rows__value">R$ 11,00</span></li>
+          </ul>
+        </div>
+        <div class="span-4">
+          <p class="t-label menu-label">Bebidas</p>
+          <ul class="rows rows--tight">
+            <li><span class="rows__name">Heineken</span><span class="rows__value">R$ 12,00</span></li>
+            <li><span class="rows__name">Stella Artois</span><span class="rows__value">R$ 10,00</span></li>
+            <li><span class="rows__name">Budweiser</span><span class="rows__value">R$ 10,00</span></li>
+            <li><span class="rows__name">Eisenbahn</span><span class="rows__value">R$ 10,00</span></li>
+            <li><span class="rows__name">Brahma Duplo, Skol, Amstel</span><span class="rows__value">R$ 7,00</span></li>
+            <li><span class="rows__name">Refrigerante ou suco</span><span class="rows__value">R$ 7,00</span></li>
+            <li><span class="rows__name">Água, com ou sem gás</span><span class="rows__value">R$ 4,00</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="grid strip6">
+        <a class="photo-link m-zoom span-2" href="#pedir" aria-label="Pedir espeto de carne"><figure class="pl-photo" style="--pl-r: 1"><img src="images/ca.jpg" alt="Espeto de carne bovina com limão, farofa e vinagrete" loading="lazy" data-source="client" data-subject="espeto de carne"></figure></a>
+        <a class="photo-link m-zoom span-2" href="#pedir" aria-label="Pedir espeto misto"><figure class="pl-photo" style="--pl-r: 1"><img src="images/misto.jpg" alt="Espeto misto de carne, linguiça e pimentão" loading="lazy" data-source="client" data-subject="espeto misto"></figure></a>
+        <a class="photo-link m-zoom span-2" href="#pedir" aria-label="Pedir queijo coalho"><figure class="pl-photo" style="--pl-r: 1"><img src="images/qui.jpg" alt="Queijo coalho grelhado no espeto" loading="lazy" data-source="client" data-subject="queijo coalho"></figure></a>
+        <a class="photo-link m-zoom span-2" href="#pedir" aria-label="Pedir linguiça"><figure class="pl-photo" style="--pl-r: 1"><img src="images/li.jpg" alt="Dois espetos de linguiça toscana com limão" loading="lazy" data-source="client" data-subject="linguiça"></figure></a>
+        <a class="photo-link m-zoom span-2" href="#pedir" aria-label="Pedir kafta"><figure class="pl-photo" style="--pl-r: 1"><img src="images/ka.jpg" alt="Espeto de kafta com limão e vinagrete" loading="lazy" data-source="client" data-subject="kafta"></figure></a>
+        <a class="photo-link m-zoom span-2" href="#pedir" aria-label="Pedir tulipa"><figure class="pl-photo" style="--pl-r: 1"><img src="images/tu.jpg" alt="Espetos de tulipa de frango com limão" loading="lazy" data-source="client" data-subject="tulipa"></figure></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- HISTÓRIA: word-highlight (moments.md). Uma frase de 12 a 40 palavras; a palavra forte em <strong>. -->
+  <section class="section statement" id="historia" data-moment="word-highlight" aria-label="História da Chico Grill">
+    <div class="wrap">
+      <p class="t-label">Desde 2000</p>
+      <p class="mo-wh__text">A Chico Grill começou com espeto na brasa e levou o <strong>churrasco</strong> para dentro do pão: costela, vinagrete, barbecue e cheddar. Hoje são mais de 40 lojas em São Paulo.</p>
+      <div class="grid historia__photos">
+        <!-- Encaixe do cliente: equipe na chapa (álbum Lightroom Guarulhos), images/guarulhos/equipe.jpg -->
+        <figure class="pl-photo span-4" style="--pl-r: .8"><img src="images/b.jpg" alt="Espeto de medalhão de carne com bacon, limão e farofa" loading="lazy" data-source="client" data-subject="medalhão"></figure>
+        <figure class="pl-photo span-4" style="--pl-r: .8"><img src="images/bony.jpg" alt="Big Bony, quatro carnes de costela, ao lado de um guaraná" loading="lazy" data-source="client" data-subject="Big Bony"></figure>
+        <figure class="pl-photo span-4" style="--pl-r: .8"><img src="images/x.jpg" alt="Espeto de panceta com limão e farofa sobre a tábua" loading="lazy" data-source="client" data-subject="panceta"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- PEDIDOS: quatro canais, cada um um cartão com foto, o ícone real e um link. -->
+  <section class="section" id="pedir" aria-labelledby="pedir-h">
+    <div class="wrap">
+      <div class="section-head head-row">
+        <div><h2 id="pedir-h"><em>Delivery</em> pelo iFood, WhatsApp ou Keeta</h2></div>
+        <p class="head-aside">Pague com PIX, cartão de crédito, débito ou dinheiro.</p>
+      </div>
+      <div class="grid grid--top canais">
+        <a class="canal m-zoom span-3" href="https://www.ifood.com.br/delivery/sao-paulo-sp/chicogrill-01-planalto-paulista/165cdd79-11f0-4eb8-8265-58d3569be6b4?utm_medium=share" target="_blank" rel="noopener noreferrer">
+          <figure class="pl-photo" style="--pl-r: 1"><img src="images/naja.jpg" alt="Big Najila com cheddar ao lado de uma Coca-Cola" loading="lazy" data-source="client" data-subject="Big Najila"></figure>
+          <span class="canal__head"><img class="ic ic-24 ic-land" src="assets/icons/ifood.svg" alt="" width="24" height="19">Pedir no iFood</span>
+          <span class="canal__text">A loja Planalto Paulista, no app do iFood.</span>
+        </a>
+        <a class="canal m-zoom span-3" href="https://api.whatsapp.com/send/?phone=5511915925731&amp;text=Ol%C3%A1&amp;type=phone_number&amp;app_absent=0" target="_blank" rel="noopener noreferrer">
+          <figure class="pl-photo" style="--pl-r: 1"><img src="images/dup.jpg" alt="Lanche de espeto duplo com suco de laranja" loading="lazy" data-source="client" data-subject="lanche de espeto duplo"></figure>
+          <span class="canal__head"><img class="ic ic-24" src="assets/icons/whatsapp.svg" alt="" width="24" height="24">Pedir no WhatsApp</span>
+          <span class="canal__text">Mande o pedido por mensagem e combine a entrega.</span>
+        </a>
+        <a class="canal m-zoom span-3" href="https://url-eu.mykeeta.com/Ujk6dSuz" target="_blank" rel="noopener noreferrer">
+          <figure class="pl-photo" style="--pl-r: 1"><img src="images/pao.jpg" alt="Pão de alho na chapa com limão" loading="lazy" data-source="client" data-subject="pão de alho"></figure>
+          <span class="canal__head"><svg class="ic ic-svg ic-24" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 10a4 4 0 0 1-8 0M3.103 6.034h17.794"/><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"/></svg>Pedir no Keeta</span>
+          <span class="canal__text">A loja Moema, no app Keeta.</span>
+        </a>
+        <a class="canal m-zoom span-3" href="https://chicogrill-moema.com" target="_blank" rel="noopener noreferrer">
+          <figure class="pl-photo" style="--pl-r: 1"><img src="images/co.jpg" alt="Espeto de coração de frango com limão, farofa e vinagrete" loading="lazy" data-source="client" data-subject="coração"></figure>
+          <span class="canal__head"><svg class="ic ic-svg ic-24" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20a14.5 14.5 0 0 0 0-20M2 12h20"/></svg>Pedir no site</span>
+          <span class="canal__text">O delivery próprio da loja Moema, direto no site.</span>
+        </a>
+      </div>
+      <div class="qa grid grid--top">
+        <div class="qa__item span-4"><h3>Até que horas a loja abre?</h3><p>Cada loja tem o seu horário, quase todas até 2h. Veja o da sua na <a class="link" href="#unidades">lista de unidades</a>.</p></div>
+        <div class="qa__item span-4"><h3>Qual é o burger mais pedido?</h3><p>O Big Jojo: duas carnes de costela, cheddar, vinagrete, barbecue e molho especial, por R$ 29,00.</p></div>
+        <div class="qa__item span-4"><h3>Entrega na minha rua?</h3><p>O iFood e o Keeta mostram a área de cada loja assim que você coloca o endereço.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--word">
+      <div class="section-head--split">
+        <div><h2 id="close-h">Pedir delivery <em>hoje à noite</em></h2><p class="t-lead">Burger, espeto e bebida gelada pelo app que você já usa.</p></div>
+        <a class="btn btn--primary" href="#pedir">Pedir delivery<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <p class="close__word cg-word" aria-hidden="true">CHICO<span>GRILL</span></p>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo cg-logo" href="#top" aria-label="Chico Grill, voltar ao início">CHICO<span>GRILL</span></a>
+          <p class="footer__lede">Burgers de costela e espetos na brasa desde 2000.</p>
+        </div>
+        <div class="span-2 footer__col"><h3>Cardápio</h3><ul><li><a href="#burgers">Burgers</a></li><li><a href="#espetos">Espetos</a></li><li><a href="#anatomia">Anatomia</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Lojas</h3><ul><li><a href="#regiao-sul">Zona Sul</a></li><li><a href="#regiao-oeste">Zona Oeste</a></li><li><a href="#regiao-gsp">Grande SP</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Pedidos</h3><ul><li><a href="https://www.ifood.com.br/delivery/sao-paulo-sp/chicogrill-01-planalto-paulista/165cdd79-11f0-4eb8-8265-58d3569be6b4" target="_blank" rel="noopener noreferrer">iFood</a></li><li><a href="https://api.whatsapp.com/send/?phone=5511915925731" target="_blank" rel="noopener noreferrer">WhatsApp</a></li><li><a href="https://url-eu.mykeeta.com/Ujk6dSuz" target="_blank" rel="noopener noreferrer">Keeta</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>A casa</h3><ul><li><a href="#historia">História</a></li><li><a href="https://instagram.com/chicogrill_01" target="_blank" rel="noopener noreferrer">Instagram</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Chico Grill</span>
+        <span>Site por <a href="https://instagram.com/tortelliweb" target="_blank" rel="noopener noreferrer">Tortelli Web</a></span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<nav class="actionbar" aria-label="Ações rápidas">
+  <a class="btn btn--primary" href="#pedir">Pedir delivery</a>
+</nav>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+<script type="module" src="page.js"></script>
+<script type="module" src="burger3d.js"></script>
+</body>
+</html>

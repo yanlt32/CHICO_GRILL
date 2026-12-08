@@ -1,0 +1,797 @@
+{
+ "start": "2026-12-07T21:51:08.594Z",
+ "round": 3,
+ "idle": 0,
+ "errors": 0,
+ "status": "open",
+ "history": [
+  {
+   "at": "2026-12-07T22:14:48.865Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 31,
+   "round": 1,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-07T22:26:42.335Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 15,
+   "round": 2,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-07T22:38:07.794Z",
+   "mode": "manual",
+   "status": "open",
+   "fails": 12,
+   "round": 3,
+   "reused": false,
+   "stopHookActive": false
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": "index.html",
+  "dir": "C:\\Users\\ladei\\OneDrive\\Documentos\\GitHub\\CHICO_GRILL\\v2",
+  "kind": "place",
+  "start": "2026-12-07T21:51:08.594Z",
+  "by": "start.mjs",
+  "url": null,
+  "category": "hambúrguer e espeto na brasa",
+  "primary": "Pedir delivery"
+ },
+ "manual": true,
+ "roundKey": "41af35c23d8f8c11:3976f76e",
+ "roundFree": false,
+ "idleFree": false,
+ "blockKey": null,
+ "fp": "41af35c23d8f8c11",
+ "page": "index.html",
+ "found": {
+  "fails": [
+   {
+    "check": "shader-lint",
+    "where": "vendor/three.module.min.js \"common\"",
+    "msg": "a shader uses \"common\" as a name (line 2: #include <common>): GLSL ES reserves it, so a strict GPU rejects the whole shader and the picture stays empty",
+    "fix": "rename it (flat, smooth, centroid, sample, patch, input, output, filter and the rest are GLSL ES reserved words)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "shader-lint"
+    ],
+    "wheres": [
+     "vendor/three.module.min.js \"common\""
+    ]
+   },
+   {
+    "check": "pinned",
+    "where": "section#anatomia > div.wrap.anat__pin \"ANATOMIA DO BIG JOJO, O DUPLO MAIS PEDID\"",
+    "msg": "held on screen for 1 screen of scroll (position: sticky) while the page moves on",
+    "fix": "let the section scroll with the page",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "pinned"
+    ],
+    "wheres": [
+     "section#anatomia > div.wrap.anat__pin \"ANATOMIA DO BIG JOJO, O DUPLO MAIS PEDID\""
+    ]
+   },
+   {
+    "check": "copy-headings",
+    "where": "h2#anat-h \"ANATOMIA DO BIG JOJO, O DUPLO MAIS PEDID\"",
+    "msg": "\"ANATOMIA DO BIG JOJO, O DUPLO MAIS PEDIDO\" names no product, part, place or section (5 headings like it; at most one brand line per page) (and 4 more like it: \"BURGERS E LANCHES NO PÃO\", \"ATÉ QUE HORAS A LOJA ABR\", \"QUAL É O BURGER MAIS PED\", \"ENTREGA NA MINHA RUA?\")",
+    "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "copy-headings"
+    ],
+    "wheres": [
+     "h2#anat-h \"ANATOMIA DO BIG JOJO, O DUPLO MAIS PEDID\""
+    ]
+   },
+   {
+    "check": "effects-fit",
+    "where": "(the page)",
+    "msg": "a place page asks for 1 WebGL context (div.anat__stage): shader effects are for tech, software, AI and gaming pages",
+    "fix": "take the WebGL effects off this page: lead with its photographs, flat colour and type (effects are for tech, software, AI and gaming pages)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "effects-fit"
+    ],
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "phone-number",
+    "where": "section#pedir > div.wrap > div.grid.grid--top:nth-of-type(2) > a.canal.m-zoom:nth-of-type(2) \"https://api.whatsapp.com/send/?phone=551\"",
+    "msg": "a WhatsApp link calls a number in a real dialable format: \"https://api.whatsapp.com/send/?phone=551\"; a visitor can dial it and reach a stranger (and 1 more like it: div.span-2.footer__col:nth-of-type(4) > ul > li:nth-of-type(2) > a)",
+    "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "phone-number"
+    ],
+    "wheres": [
+     "section#pedir > div.wrap > div.grid.grid--top:nth-of-type(2) > a.canal.m-zoom:nth-of-type(2) \"https://api.whatsapp.com/send/?phone=551\""
+    ]
+   },
+   {
+    "check": "empty-area",
+    "where": "section#anatomia \"ANATOMIA DO BIG JOJO, O DUPLO MAIS PEDID\"",
+    "msg": "54% of the section is empty: 880px above its first content, in its 1620px of rows (WARN over 35%, FAIL over 50%)",
+    "fix": "fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "empty-area"
+    ],
+    "wheres": [
+     "section#anatomia \"ANATOMIA DO BIG JOJO, O DUPLO MAIS PEDID\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "main#top",
+    "msg": "the page is 10 screens long (9000px on a 900px screen): a place page runs 3 to 6 screens (over 7 FAIL) (SR-2)",
+    "fix": "keep a place page at 3 to 6 screens: merge a short block into the section above, or cut a section",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "main#top"
+    ]
+   },
+   {
+    "check": "section-air",
+    "where": "section#anatomia / section#burgers",
+    "msg": "1090px of air between the content of these two sections: 128-480px (64-600px WARN) (SR-3)",
+    "fix": "keep 128-480px of air between the content of neighbouring sections (112-420px on a phone): the sections' padding (--padt, --padb)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-air"
+    ],
+    "wheres": [
+     "section#anatomia / section#burgers"
+    ]
+   },
+   {
+    "check": "section-air",
+    "where": "section#anatomia \"Anatomia do Big Jojo, o duplo mais pedid\"",
+    "msg": "the content fills 39.4% of the section's height (710 of 1800px): 55% or more (40% WARN) (SR-3)",
+    "fix": "fill the section to 55%: more content, a picture or a background layer, or merge it into the section above as its last block",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-air"
+    ],
+    "wheres": [
+     "section#anatomia \"Anatomia do Big Jojo, o duplo mais pedid\""
+    ]
+   },
+   {
+    "check": "split-pair",
+    "where": "section#pedir > div.wrap > div.section-head.head-row \"Delivery pelo iFood, WhatsApp ou Keeta P\"",
+    "msg": "the two columns of the split start 10px apart at the top: a split's columns are top-aligned, 8px either way (SR-8)",
+    "fix": "top-align both columns of the split (align-items: start)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "split-pair"
+    ],
+    "wheres": [
+     "section#pedir > div.wrap > div.section-head.head-row \"Delivery pelo iFood, WhatsApp ou Keeta P\""
+    ]
+   },
+   {
+    "check": "no-visual",
+    "where": "section#unidades \"MAIS DE 40 LOJAS EM SÃO PAULO E NA GRAND\"",
+    "msg": "pictures, effects and mocks cover 14% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section#unidades \"MAIS DE 40 LOJAS EM SÃO PAULO E NA GRAND\""
+    ]
+   },
+   {
+    "check": "no-visual",
+    "where": "section#espetos \"ESPETOS NA BRASA E BEBIDAS\"",
+    "msg": "pictures, effects and mocks cover 11% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section#espetos \"ESPETOS NA BRASA E BEBIDAS\""
+    ]
+   },
+   {
+    "check": "contrast",
+    "where": "div.qa.grid > div.qa__item.span-4:nth-of-type(1) > p > a.link \"lista de unidades\"",
+    "msg": "body text over a effect reads at 2.8:1 at its worst tenth (needs 4.5:1)",
+    "fix": "put the text on a calm part of the picture, or on a solid panel",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "contrast"
+    ],
+    "wheres": [
+     "div.qa.grid > div.qa__item.span-4:nth-of-type(1) > p > a.link \"lista de unidades\""
+    ]
+   },
+   {
+    "check": "sparse",
+    "where": "#anatomia section.section.anat \"Anatomia do Big Jojo, o duplo ma\"",
+    "msg": "its content fills 39% of its screen; merge it or give it its visual (0.55 is the aim)",
+    "fix": "fill the section or make it a screen shorter",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "sparse"
+    ],
+    "wheres": [
+     "#anatomia section.section.anat \"Anatomia do Big Jojo, o duplo ma\""
+    ]
+   },
+   {
+    "check": "hero-lines",
+    "where": "section.hero h1",
+    "msg": "the check fills the h1 to 48 characters (this hero's maxChars in heroes.json), not the page's own: it takes 3 lines at 1440, 2 at most",
+    "fix": "the check fills the h1 to this hero's maxChars, not your own: take the next type pairing the deal printed (start.mjs); when the h1 is final and fits, waive it (target: section.hero h1)",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "hero-lines"
+    ],
+    "wheres": [
+     "section.hero h1"
+    ]
+   },
+   {
+    "check": "screen-height",
+    "where": "#unidades section.section.g2 \"Mais de 40 lojas em São Paulo e \"",
+    "msg": "1839px, 2.18 screens; a section is exactly one or two (--h), or on a phone at least one that its content fills",
+    "fix": "make the section exactly one or two screens (--h: 1 or 2)",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "screen-height"
+    ],
+    "wheres": [
+     "#unidades section.section.g2 \"Mais de 40 lojas em São Paulo e \""
+    ]
+   },
+   {
+    "check": "screen-height",
+    "where": "#pedir section.section \"Delivery pelo iFood, WhatsApp ou\"",
+    "msg": "1988px, 2.36 screens; a section is exactly one or two (--h), or on a phone at least one that its content fills",
+    "fix": "make the section exactly one or two screens (--h: 1 or 2)",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "screen-height"
+    ],
+    "wheres": [
+     "#pedir section.section \"Delivery pelo iFood, WhatsApp ou\""
+    ]
+   }
+  ],
+  "warns": [
+   {
+    "check": "scroll-reveal",
+    "where": "section#historia > div.wrap > p.mo-wh__text \"A Chico Grill começou com espeto na bras\"",
+    "msg": "starts \"color\" (0.2 s) the moment it is scrolled into view (an IntersectionObserver) on span.mo-w:nth-of-type(1) (inside a dealt moment's section, [data-moment]: an enter moment is expected on every kind; its still is judged under reduced motion)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "no-visual",
+    "where": "section#unidades \"MAIS DE 40 LOJAS EM SÃO PAULO E NA GRAND\"",
+    "msg": "pictures, effects and mocks cover 15% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "no-visual",
+    "where": "section#espetos \"ESPETOS NA BRASA E BEBIDAS\"",
+    "msg": "pictures, effects and mocks cover 23% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-buttons",
+    "where": "header.nav.nav--split > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"Pedir delivery\"",
+    "msg": "\"Pedir delivery\" does not start with a verb (book, buy, try, start, get, see...)",
+    "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(1) > a.nav__link \"Unidades\"",
+    "msg": "\"Unidades\" opens a section headed \"MAIS DE 40 LOJAS EM SÃO PAULO E NA GRANDE SP\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "header.nav.nav--split > div.wrap.nav__bar > a.nav__logo.cg-logo \"CHICO GRILL\"",
+    "msg": "\"CHICO GRILL\" opens a section headed \"HAMBÚRGUER E ESPETO NA BRASA EM SP\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "label-centre",
+    "where": "header.nav.nav--split > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"Pedir delivery\"",
+    "msg": "its label sits 18px off-centre (25px of room at the left, 43px at the right)",
+    "fix": "centre the label in its button, or fill the empty side with an icon",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-current",
+    "where": "header.nav.nav--split",
+    "msg": "the nav stays on screen with 4 links to the page's sections, but never marks the one you are in (no link changes as the page scrolls)",
+    "fix": "mark the link of the section on screen (a colour, a weight or a line under it) as the visitor scrolls",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "skip-link",
+    "where": "header.nav.nav--split > div.wrap.nav__bar > a.skip-link:nth-of-type(1) \"Pular para o conteúdo\"",
+    "msg": "the first Tab stop is \"Pular para o conteúdo\", not a skip link: a keyboard user tabs through the whole nav on every visit",
+    "fix": "add the starter's skip link as the header's first child: <a class=\"skip-link\" href=\"#top\">Skip to content</a>",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "action-repeat",
+    "where": "header.nav.nav--split > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"pedir delivery\"",
+    "msg": "\"pedir delivery\" shows 2 times on the first screen at 1440px (nav, hero): the nav's button and the hero's; nothing else on the screen may repeat it",
+    "fix": "show the action once a screen besides the nav's button: the hero's, the close's or the phone bar's, never all at once",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "split-pair",
+    "where": "section#anatomia > div.wrap.anat__pin > div.grid.grid--top \"Anatomia do Big Jojo, o duplo mais pedid\"",
+    "msg": "the split's columns are off the page's one pair of lines: its right column starts at x 630, the first split's at 732; its right column starts at x 630, on none of the split lines 732 (k=6) (it sits in a part held on screen as the page scrolls: told as a WARN) (SR-8)",
+    "fix": "start every split's right column on one shared line (wrap.left + k x (width + 24) / 12, k 5, 6 or 7; 6 on a place page) and end the left one 24px before it",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav",
+    "where": "header.nav.nav--split > div.wrap.nav__bar > button.nav__toggle",
+    "msg": "the nav is lopsided: its last item ends 13px inside the content's edge (366px), while its first starts on the other edge",
+    "fix": "start the nav's first item and end its last on the content's two edges",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cta",
+    "where": "section#unidades \"MAIS DE 40 LOJAS EM SÃO PAULO E NA GRAND\"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "main#top > section.hero.hero--place / section#unidades",
+    "msg": "119px between these sections, -43% against the median 209px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "proximity",
+    "where": "div.wrap > div.group > div.grid.grid--top > figure.pl-photo.span-6 \"Procure pelo bairro ou pela cidade 36 lo\"",
+    "msg": "stacked at this width, the visual starts 14px under the text and buttons above it (\"Procure pelo bairro ou pela ci\"): it reads glued to them",
+    "fix": "give the stacked split the section's own gap between text and visual (40px or more on a phone)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-weight",
+    "where": "div.grid.strip6 > a.photo-link.m-zoom:nth-of-type(1) > figure.pl-photo > img \"ca.jpg\"",
+    "msg": "11 photographs are 3x or more wider than drawn on the phone, with no srcset: ca.jpg is 1600px (299 KB) for a 165px frame; on a phone it arrives late and its frame shows only its ground until then",
+    "fix": "give each photograph srcset and sizes (a 800px and a 1600px file), or a smaller file: the frame never shows empty",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-numbered",
+    "msg": "8 step numbers",
+    "fix": "number only steps that happen in order (references/copy-tells.md)",
+    "widths": [],
+    "from": "copy",
+    "where": "(the copy)",
+    "exact": false
+   }
+  ],
+  "crashed": [],
+  "seconds": {
+   "consistency": 325,
+   "layout": 19
+  }
+ },
+ "open": [
+  {
+   "check": "empty-area",
+   "where": "section#anatomia \"ANATOMIA DO BIG JOJO, O DUPLO MAIS PEDID\"",
+   "msg": "54% of the section is empty: 880px above its first content, in its 1620px of rows (WARN over 35%, FAIL over 50%)",
+   "fix": "fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "empty-area"
+   ],
+   "wheres": [
+    "section#anatomia \"ANATOMIA DO BIG JOJO, O DUPLO MAIS PEDID\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "main#top",
+   "msg": "the page is 10 screens long (9000px on a 900px screen): a place page runs 3 to 6 screens (over 7 FAIL) (SR-2)",
+   "fix": "keep a place page at 3 to 6 screens: merge a short block into the section above, or cut a section",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "main#top"
+   ]
+  },
+  {
+   "check": "section-air",
+   "where": "section#anatomia / section#burgers",
+   "msg": "1090px of air between the content of these two sections: 128-480px (64-600px WARN) (SR-3)",
+   "fix": "keep 128-480px of air between the content of neighbouring sections (112-420px on a phone): the sections' padding (--padt, --padb)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-air"
+   ],
+   "wheres": [
+    "section#anatomia / section#burgers"
+   ]
+  },
+  {
+   "check": "section-air",
+   "where": "section#anatomia \"Anatomia do Big Jojo, o duplo mais pedid\"",
+   "msg": "the content fills 39.4% of the section's height (710 of 1800px): 55% or more (40% WARN) (SR-3)",
+   "fix": "fill the section to 55%: more content, a picture or a background layer, or merge it into the section above as its last block",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-air"
+   ],
+   "wheres": [
+    "section#anatomia \"Anatomia do Big Jojo, o duplo mais pedid\""
+   ]
+  },
+  {
+   "check": "split-pair",
+   "where": "section#pedir > div.wrap > div.section-head.head-row \"Delivery pelo iFood, WhatsApp ou Keeta P\"",
+   "msg": "the two columns of the split start 10px apart at the top: a split's columns are top-aligned, 8px either way (SR-8)",
+   "fix": "top-align both columns of the split (align-items: start)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "split-pair"
+   ],
+   "wheres": [
+    "section#pedir > div.wrap > div.section-head.head-row \"Delivery pelo iFood, WhatsApp ou Keeta P\""
+   ]
+  },
+  {
+   "check": "no-visual",
+   "where": "section#unidades \"MAIS DE 40 LOJAS EM SÃO PAULO E NA GRAND\"",
+   "msg": "pictures, effects and mocks cover 14% of this section; a feature section needs a visual (about 25% or more)",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "section#unidades \"MAIS DE 40 LOJAS EM SÃO PAULO E NA GRAND\""
+   ]
+  },
+  {
+   "check": "no-visual",
+   "where": "section#espetos \"ESPETOS NA BRASA E BEBIDAS\"",
+   "msg": "pictures, effects and mocks cover 11% of this section; a feature section needs a visual (about 25% or more)",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "section#espetos \"ESPETOS NA BRASA E BEBIDAS\""
+   ]
+  },
+  {
+   "check": "contrast",
+   "where": "div.qa.grid > div.qa__item.span-4:nth-of-type(1) > p > a.link \"lista de unidades\"",
+   "msg": "body text over a effect reads at 2.8:1 at its worst tenth (needs 4.5:1)",
+   "fix": "put the text on a calm part of the picture, or on a solid panel",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "contrast"
+   ],
+   "wheres": [
+    "div.qa.grid > div.qa__item.span-4:nth-of-type(1) > p > a.link \"lista de unidades\""
+   ]
+  },
+  {
+   "check": "sparse",
+   "where": "#anatomia section.section.anat \"Anatomia do Big Jojo, o duplo ma\"",
+   "msg": "its content fills 39% of its screen; merge it or give it its visual (0.55 is the aim)",
+   "fix": "fill the section or make it a screen shorter",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "sparse"
+   ],
+   "wheres": [
+    "#anatomia section.section.anat \"Anatomia do Big Jojo, o duplo ma\""
+   ]
+  },
+  {
+   "check": "hero-lines",
+   "where": "section.hero h1",
+   "msg": "the check fills the h1 to 48 characters (this hero's maxChars in heroes.json), not the page's own: it takes 3 lines at 1440, 2 at most",
+   "fix": "the check fills the h1 to this hero's maxChars, not your own: take the next type pairing the deal printed (start.mjs); when the h1 is final and fits, waive it (target: section.hero h1)",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "hero-lines"
+   ],
+   "wheres": [
+    "section.hero h1"
+   ]
+  },
+  {
+   "check": "screen-height",
+   "where": "#unidades section.section.g2 \"Mais de 40 lojas em São Paulo e \"",
+   "msg": "1839px, 2.18 screens; a section is exactly one or two (--h), or on a phone at least one that its content fills",
+   "fix": "make the section exactly one or two screens (--h: 1 or 2)",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "screen-height"
+   ],
+   "wheres": [
+    "#unidades section.section.g2 \"Mais de 40 lojas em São Paulo e \""
+   ]
+  },
+  {
+   "check": "screen-height",
+   "where": "#pedir section.section \"Delivery pelo iFood, WhatsApp ou\"",
+   "msg": "1988px, 2.36 screens; a section is exactly one or two (--h), or on a phone at least one that its content fills",
+   "fix": "make the section exactly one or two screens (--h: 1 or 2)",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "screen-height"
+   ],
+   "wheres": [
+    "#pedir section.section \"Delivery pelo iFood, WhatsApp ou\""
+   ]
+  }
+ ],
+ "waived": [
+  {
+   "check": "shader-lint",
+   "where": "vendor/three.module.min.js \"common\"",
+   "msg": "a shader uses \"common\" as a name (line 2: #include <common>): GLSL ES reserves it, so a strict GPU rejects the whole shader and the picture stays empty",
+   "fix": "rename it (flat, smooth, centroid, sample, patch, input, output, filter and the rest are GLSL ES reserved words)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "shader-lint"
+   ],
+   "wheres": [
+    "vendor/three.module.min.js \"common\""
+   ],
+   "reason": "#include <common> is a three.js chunk directive replaced before compile; no shader ever contains the word"
+  },
+  {
+   "check": "pinned",
+   "where": "section#anatomia > div.wrap.anat__pin \"ANATOMIA DO BIG JOJO, O DUPLO MAIS PEDID\"",
+   "msg": "held on screen for 1 screen of scroll (position: sticky) while the page moves on",
+   "fix": "let the section scroll with the page",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "pinned"
+   ],
+   "wheres": [
+    "section#anatomia > div.wrap.anat__pin \"ANATOMIA DO BIG JOJO, O DUPLO MAIS PEDID\""
+   ],
+   "reason": "the client's 3D anatomy holds for one screen while the scroll opens the burger layer by layer; it is the page's section moment"
+  },
+  {
+   "check": "copy-headings",
+   "where": "h2#anat-h \"ANATOMIA DO BIG JOJO, O DUPLO MAIS PEDID\"",
+   "msg": "\"ANATOMIA DO BIG JOJO, O DUPLO MAIS PEDIDO\" names no product, part, place or section (5 headings like it; at most one brand line per page) (and 4 more like it: \"BURGERS E LANCHES NO PÃO\", \"ATÉ QUE HORAS A LOJA ABR\", \"QUAL É O BURGER MAIS PED\", \"ENTREGA NA MINHA RUA?\")",
+   "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "copy-headings"
+   ],
+   "wheres": [
+    "h2#anat-h \"ANATOMIA DO BIG JOJO, O DUPLO MAIS PEDID\""
+   ],
+   "reason": "Portuguese headings: each names a thing (lojas, Big Jojo, burgers, espetos, delivery); the noun check reads English"
+  },
+  {
+   "check": "effects-fit",
+   "where": "(the page)",
+   "msg": "a place page asks for 1 WebGL context (div.anat__stage): shader effects are for tech, software, AI and gaming pages",
+   "fix": "take the WebGL effects off this page: lead with its photographs, flat colour and type (effects are for tech, software, AI and gaming pages)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "effects-fit"
+   ],
+   "wheres": [
+    "(the page)"
+   ],
+   "reason": "the client asked for a 3D burger section, each layer with its story; one WebGL context, photograph fallback"
+  },
+  {
+   "check": "phone-number",
+   "where": "section#pedir > div.wrap > div.grid.grid--top:nth-of-type(2) > a.canal.m-zoom:nth-of-type(2) \"https://api.whatsapp.com/send/?phone=551\"",
+   "msg": "a WhatsApp link calls a number in a real dialable format: \"https://api.whatsapp.com/send/?phone=551\"; a visitor can dial it and reach a stranger (and 1 more like it: div.span-2.footer__col:nth-of-type(4) > ul > li:nth-of-type(2) > a)",
+   "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "phone-number"
+   ],
+   "wheres": [
+    "section#pedir > div.wrap > div.grid.grid--top:nth-of-type(2) > a.canal.m-zoom:nth-of-type(2) \"https://api.whatsapp.com/send/?phone=551\""
+   ],
+   "reason": "the client's own WhatsApp order line, given on the V1 site the brief asks to keep"
+  }
+ ],
+ "warnCount": 17,
+ "at": "2026-12-07T22:38:07.799Z",
+ "openTold": true
+}

@@ -1,0 +1,7 @@
+[
+  { "check": "effects-fit", "target": "(the page)", "reason": "the client asked for a 3D burger section, each layer with its story; one WebGL context, photograph fallback" },
+  { "check": "pinned", "target": "anat__pin", "reason": "the client's 3D anatomy holds for one screen while the scroll opens the burger layer by layer; it is the page's section moment" },
+  { "check": "phone-number", "target": "api.whatsapp.com", "reason": "the client's own WhatsApp order line, given on the V1 site the brief asks to keep" },
+  { "check": "shader-lint", "target": "three.module.min.js", "reason": "#include <common> is a three.js chunk directive replaced before compile; no shader ever contains the word" },
+  { "check": "copy-headings", "target": "h2#anat-h", "reason": "Portuguese headings: each names a thing (lojas, Big Jojo, burgers, espetos, delivery); the noun check reads English" }
+]

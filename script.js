@@ -493,5 +493,5 @@ document.addEventListener('keydown', e => {
 
 // ── LOG ──────────────────────────────────────────────────────
 console.log('%cChico Grill 🍔', 'font-size:1.5rem;font-weight:bold;color:#f97316;');
-console.log('%c40+ unidades em São Paulo. O cheddar mais insano!', 'color:#fbbf24;');
+console.log('%c30+ unidades em São Paulo. O cheddar mais insano!', 'color:#fbbf24;');
 console.log('%cSEO otimizado | Responsivo | Acessível ✓', 'color:#22c55e;font-size:0.8rem;');

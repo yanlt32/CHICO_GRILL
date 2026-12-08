@@ -1,0 +1,146 @@
+/* ============================================================
+   CHICO GRILL V2: as mudanças sobre o site original.
+   O style.css original segue intacto; este arquivo só aperta
+   espaços, preenche a seção Unidades e estiliza a seção 3D.
+   ============================================================ */
+
+/* ── 1. Menos espaço vazio entre seções ─────────────────────── */
+.sobre, .cardapio, .unidades, .delivery, .instagram, .faq-section {
+    padding: clamp(56px, 7vw, 88px) 0;
+}
+.cta-final { padding: clamp(64px, 9vw, 104px) 0; }
+.section-header { margin-bottom: 2rem; }
+@media (min-width: 768px) { .section-header { margin-bottom: 2.5rem; } }
+.footer { padding-top: clamp(40px, 6vw, 64px); }
+.sobre-grid, .delivery-grid { gap: clamp(2rem, 4vw, 3.5rem); }
+.swiper { padding-bottom: 2.75rem !important; }
+
+/* a foto do CTA final passa a ser do próprio cardápio, não de banco de imagens */
+.cta-bg { background-image: url('images/toguro.jpg'); }
+
+/* ── 2. Unidades: texto + atalhos por região + foto ─────────── */
+.unidades-v2 { text-align: left; }
+.unid-grid { display: grid; grid-template-columns: 1fr; gap: 2.5rem; align-items: center; }
+@media (min-width: 1024px) { .unid-grid { grid-template-columns: 1fr 1fr; gap: 3.5rem; } }
+.unid-desc { color: var(--cinza-claro); font-size: 1.02rem; line-height: 1.7; max-width: 480px; margin-bottom: 1.75rem; }
+.unid-regioes { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; margin-bottom: 1.75rem; }
+.unid-regiao {
+    display: flex; align-items: center; gap: .85rem; width: 100%;
+    padding: 1rem 1.1rem; text-align: left; color: var(--branco);
+    background: var(--preto-medio); border: 1px solid var(--preto-borda); border-radius: var(--radius-md);
+    transition: var(--transition);
+}
+.unid-regiao:hover { border-color: var(--laranja); transform: translateY(-2px); background: rgba(249,115,22,.06); }
+.unid-count {
+    font-family: var(--font-display); font-size: 2rem; line-height: 1; letter-spacing: 1px; min-width: 2.2ch;
+    background: var(--gradient); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+}
+.unid-nome { flex: 1; font-family: var(--font-ui); font-weight: 600; font-size: .92rem; }
+.unid-regiao i { color: var(--cinza); font-size: .8rem; transition: var(--transition); }
+.unid-regiao:hover i { color: var(--laranja); transform: translateX(3px); }
+.unid-foto { position: relative; border-radius: var(--radius-lg); overflow: hidden; aspect-ratio: 4 / 3; }
+.unid-foto img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
+.unid-foto:hover img { transform: scale(1.03); }
+.unid-badge {
+    position: absolute; left: 1.25rem; bottom: 1.25rem; display: flex; align-items: center; gap: .7rem;
+    padding: .9rem 1.2rem; border-radius: var(--radius-md);
+    background: rgba(8,8,8,.85); backdrop-filter: blur(10px); border: 1px solid var(--cinza-border);
+    font-family: var(--font-ui); font-weight: 600; font-size: .85rem; line-height: 1.35;
+}
+.unid-badge i { color: var(--laranja); font-size: 1.2rem; }
+@media (max-width: 480px) { .unid-regioes { grid-template-columns: 1fr; } }
+
+/* ── 3. Anatomia do burger (3D) ──────────────────────────────── */
+.anatomia { position: relative; height: 200vh; height: 200svh; background: var(--preto); }
+.anat-pin {
+    position: sticky; top: 0; height: 100vh; height: 100svh;
+    padding: calc(var(--nav-h, 72px) + clamp(16px, 3vw, 40px)) 0 clamp(16px, 3vw, 40px);
+    overflow: hidden;
+}
+.anat-pin::before {                       /* o brilho laranja da brasa atrás do lanche */
+    content: ''; position: absolute; right: -10%; top: 50%; width: 70vw; height: 70vw; max-width: 900px; max-height: 900px;
+    transform: translateY(-45%); border-radius: 50%; pointer-events: none;
+    background: radial-gradient(circle, rgba(249,115,22,.16) 0%, rgba(249,115,22,.05) 40%, transparent 68%);
+}
+.anat-grid { position: relative; height: 100%; display: grid; grid-template-columns: 1fr; gap: 1rem; }
+@media (min-width: 1024px) { .anat-grid { grid-template-columns: 5fr 7fr; gap: 3rem; align-items: center; } }
+.anat-copy { display: flex; flex-direction: column; min-height: 0; }
+.anat-copy .section-title { margin-bottom: .6rem; }
+.anat-hint { color: var(--cinza-claro); font-size: .95rem; margin-bottom: 1.25rem; }
+.anat-hint i { color: var(--laranja); margin-right: .35rem; }
+
+.anat__list { list-style: none; margin: 0; padding: 0; display: grid; gap: .4rem; }
+.anat__list button {
+    display: grid; grid-template-columns: 2.4rem 1fr; align-items: center; width: 100%;
+    padding: .55rem .9rem; text-align: left; color: var(--cinza-claro);
+    background: transparent; border: 1px solid transparent; border-radius: var(--radius-md);
+    transition: background var(--transition), border-color var(--transition), color var(--transition);
+}
+.anat__list button:hover { background: var(--preto-medio); color: var(--branco); }
+.anat__n { font-family: var(--font-display); font-size: 1.1rem; letter-spacing: 1px; color: var(--cinza); }
+.anat__name { font-family: var(--font-display); font-size: 1.45rem; letter-spacing: 1px; line-height: 1.1; }
+.anat__text { grid-column: 2; display: none; margin-top: .3rem; color: var(--cinza-claro); font-size: .92rem; line-height: 1.55; }
+.anat__list button[aria-pressed="true"] {
+    background: var(--laranja-suave); border-color: rgba(249,115,22,.35); color: var(--branco);
+}
+.anat__list button[aria-pressed="true"] .anat__n { color: var(--laranja); }
+.anat__list button[aria-pressed="true"] .anat__text { display: block; }
+
+.anat__stage { position: relative; min-height: 0; height: 100%; }
+.anat__fallback { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: var(--radius-lg); }
+.anat__canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: pan-y; cursor: grab; opacity: 0; transition: opacity .6s ease; }
+.anat__canvas:active { cursor: grabbing; }
+.anat__stage.is-gl .anat__canvas { opacity: 1; }
+.anat__stage.is-gl .anat__fallback { display: none; }
+
+/* tablet e celular: o texto em cima, só a camada ativa aberta, o lanche embaixo */
+@media (max-width: 1023px) {
+    .anat-grid { grid-template-rows: auto 1fr; }
+    .anat__list { grid-template-columns: repeat(4, 1fr); gap: .35rem; }
+    .anat__list button { grid-template-columns: 1fr; padding: .45rem .5rem; text-align: center; }
+    .anat__list button .anat__name { font-size: 1rem; }
+    .anat__n { font-size: .85rem; }
+    .anat__text { display: none !important; }
+    .anat-current { display: block; min-height: 3em; margin-top: .75rem; color: var(--cinza-claro); font-size: .92rem; line-height: 1.5; }
+}
+@media (min-width: 1024px) { .anat-current { display: none; } }
+@media (max-width: 480px) {
+    .anat__list button .anat__name { font-size: .85rem; letter-spacing: .5px; }
+    .anat-hint { font-size: .85rem; margin-bottom: .75rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .anatomia { height: auto; }
+    .anat-pin { position: relative; height: 100vh; }
+}
+
+/* ── 4. Faixa: letreiro de cardápio (sem emojis e sem degradê) ── */
+.marquee-strip.mq-v2 {
+    background: var(--preto);
+    border-top: 1px solid var(--laranja); border-bottom: 1px solid var(--laranja);
+    padding: .9rem 0;
+}
+.mq-v2 .marquee-track { gap: 0; animation-duration: 45s; }
+.mq-v2 .mq-item {
+    display: inline-flex; align-items: baseline; gap: .6rem; padding: 0 1.6rem;
+    font-family: var(--font-display); font-size: clamp(1.15rem, 2.2vw, 1.5rem); letter-spacing: 1.5px;
+    color: var(--branco); text-transform: uppercase; position: relative;
+}
+.mq-v2 .mq-item b { font-weight: 400; color: var(--laranja); }
+.mq-v2 .mq-item::after {               /* separador: um losango pequeno, como num letreiro */
+    content: ''; position: absolute; right: -3px; top: 50%; width: 6px; height: 6px;
+    background: var(--preto-borda); transform: translateY(-50%) rotate(45deg);
+}
+.mq-v2:hover .marquee-track { animation-play-state: paused; }
+
+/* Porção de batata: item novo do cardápio, ganha destaque na aba */
+.bebida-card.bebida-destaque { border-color: var(--laranja); background: linear-gradient(160deg, rgba(249,115,22,.14), var(--preto-medio) 70%); }
+.bebida-card.bebida-destaque .bebida-preco { color: var(--laranja); }
+/* Delivery: a foto acompanha a altura da coluna de texto, sem sair da tela;
+   o anel tracejado invadia o título e saiu */
+.delivery { overflow-x: clip; }
+.delivery-deco-ring { display: none; }
+@media (min-width: 1024px) {
+    .delivery-grid { align-items: stretch; }
+    .delivery-image-wrap, .delivery-img-frame { height: 100%; }
+    .delivery-img-frame img { height: 100%; min-height: 460px; }
+}
